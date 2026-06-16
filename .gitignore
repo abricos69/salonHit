@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.log
+
+# Local Claude Code settings (personal, not shared)
+.claude/settings.local.json
